@@ -1,12 +1,12 @@
---extra-index-url https://download.pytorch.org/whl/cu124
+--extra-index-url https://download.pytorch.org/whl/cu128
 
 depth_anything_3
 numpy
 opencv_python
 opencv_python_headless
 scipy
-torch==2.6.0+cu124
-torchvision==0.21.0+cu124
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
 typer
 pillow
 addict
